@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prashant842004/Javascript_Dsa/tree/master/0001-two-sum) |
+| [0078-subsets](https://github.com/prashant842004/Javascript_Dsa/tree/master/0078-subsets) |
 | [0217-contains-duplicate](https://github.com/prashant842004/Javascript_Dsa/tree/master/0217-contains-duplicate) |
 | [0456-132-pattern](https://github.com/prashant842004/Javascript_Dsa/tree/master/0456-132-pattern) |
 ## Hash Table
@@ -56,4 +57,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/prashant842004/Javascript_Dsa/tree/master/0206-reverse-linked-list) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/prashant842004/Javascript_Dsa/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/prashant842004/Javascript_Dsa/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
